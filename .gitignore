@@ -1,0 +1,38 @@
+# Graphify cache y archivos internos temporales
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/.needs_update
+
+# Archivos temporales y de respaldo
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+~$*
+
+# Credenciales y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*credentials*.json
+*secrets*.json
+
+# Archivos del sistema operativo y entornos locales
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
